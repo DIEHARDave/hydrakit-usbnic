@@ -1,0 +1,14 @@
+[Unit]
+Description=HydraKit USB Ethernet
+After=systemd-networkd.service
+
+[Service]
+ExecStart=/home/sovol/hydrakit-usbnic/usbnic.sh run
+ExecStopPost=/home/sovol/hydrakit-usbnic/usbnic.sh clean
+Restart=always
+RestartSec=10
+# never in the way of a print
+Nice=10
+
+[Install]
+WantedBy=multi-user.target

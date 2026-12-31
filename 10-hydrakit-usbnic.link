@@ -1,0 +1,7 @@
+# USB network adapters keep the name eth0, which Sovol's eth0.network (DHCP) is for.
+[Match]
+Driver=cdc_ether cdc_ncm r8152 ax88179_178a asix
+
+[Link]
+NamePolicy=
+Name=eth0
