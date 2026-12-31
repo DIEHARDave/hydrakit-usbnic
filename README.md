@@ -1,8 +1,8 @@
 # HydraKit USB Ethernet for the Sovol M1D
 
-> **EXPERIMENTAL.** This plugin has only been tested on an emulated M1D. An
-> earlier script that switched the adapter in the same way worked on a real
-> one.
+> **EXPERIMENTAL.** An RTL8153B adapter has worked on a real M1D with this method,
+> in an earlier script. The plugin adds to it, and those parts were tested on an
+> emulated M1D.
 
 Lets the Sovol M1D use a USB network adapter. No driver is installed: it uses
 the ones in Sovol's kernel.
